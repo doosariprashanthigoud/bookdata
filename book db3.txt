@@ -1,0 +1,59 @@
+REPO:BOOOKREPO.JAVA:
+package com.example.demo.repo;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.example.demo.entity.Book;
+
+public interface BookRepo extends JpaRepository<Book, String> {
+	
+
+}
+
+
+SERVICE:STUDENTDBAPPLICATION.JAVA:
+package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class StuDbApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(StuDbApplication.class, args);
+	}
+
+}
+
+
+RESOURSES:APPLICATION.PROPERTIES:
+package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class StuDbApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(StuDbApplication.class, args);
+	}
+
+}
+
+
+STUDENTDBAPPLICATIONTESTS.JAVA:
+package com.example.demo;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class StuDbApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}

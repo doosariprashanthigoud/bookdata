@@ -1,0 +1,144 @@
+ENTITY:BOOK.JAVA:
+package com.example.demo.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class Book {
+	
+	int price;
+	String author;
+	@Id
+	String name;
+	
+	public Book() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	public Book(String name, int price, String author) {
+		super();
+		this.name = name;
+		this.price = price;
+		this.author = author;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public int getPrice() {
+		return price;
+	}
+	public void setPrice(int price) {
+		this.price = price;
+	}
+	public String getAuthor() {
+		return author;
+	}
+	public void setAuthor(String author) {
+		this.author = author;
+	}
+	@Override
+	public String toString() {
+		return "Book [name=" + name + ", price=" + price + ", author=" + author + "]";
+	}
+	
+	
+
+}
+
+
+
+EMPLOYEE.JAVA:package com.example.demo.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class Employee {
+	
+	
+	@Id
+	int eid;
+	String name;
+	String orgName;
+	String dept;
+	int sal;
+	public Employee() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	public Employee(int eid, String name, String orgName, String dept, int sal) {
+		super();
+		this.eid = eid;
+		this.name = name;
+		this.orgName = orgName;
+		this.dept = dept;
+		this.sal = sal;
+	}
+	public int getEid() {
+		return eid;
+	}
+	public void setEid(int eid) {
+		this.eid = eid;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getOrgName() {
+		return orgName;
+	}
+	public void setOrgName(String orgName) {
+		this.orgName = orgName;
+	}
+	public String getDept() {
+		return dept;
+	}
+	public void setDept(String dept) {
+		this.dept = dept;
+	}
+	public int getSal() {
+		return sal;
+	}
+	public void setSal(int sal) {
+		this.sal = sal;
+	}
+	@Override
+	public String toString() {
+		return "Employee [eid=" + eid + ", name=" + name + ", orgName=" + orgName + ", dept=" + dept + ", sal=" + sal
+				+ "]";
+	}
+	
+	
+}
+
+
+LAPTOP.JAVA:
+package com.example.demo.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class Laptop {
+	
+	
+	String brand;
+	int price;
+	@Id
+	String model;
+	String color;
+	public Laptop() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+	
+	
+
+}
